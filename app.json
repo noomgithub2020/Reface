@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Reface",
+    "slug": "reface",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Reface uses your camera so you can take a photo for a private appearance preview.",
+        "NSPhotoLibraryUsageDescription": "Reface uses your photo library so you can choose a face image for a private appearance preview.",
+        "NSPhotoLibraryAddUsageDescription": "Reface can save preview images only when you choose to save them."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#f7efe8"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
